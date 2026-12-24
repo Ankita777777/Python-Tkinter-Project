@@ -10,7 +10,6 @@ def get_digit(digit):
 def clear():
     result_label.config(text='')
 
-
 def get_operator(op):
     global first_number,operator
 
@@ -33,7 +32,7 @@ def get_result():
         if second_number == 0:
             result_label.config(text='Error')
         else:
-            result_label.config(text=str(first_number / second_number))
+            result_label.config(text=str(round(first_number / second_number,2)))
 
 
 root= Tk()
